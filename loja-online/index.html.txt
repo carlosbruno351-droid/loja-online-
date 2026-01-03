@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Minha Loja Online</title>
+</head>
+<body>
+  <h1>🚀 Minha loja está online!</h1>
+  <p>Site publicado com sucesso no Vercel.</p>
+</body>
+</html>
